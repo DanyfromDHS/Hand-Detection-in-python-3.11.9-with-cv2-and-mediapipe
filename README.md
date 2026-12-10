@@ -1,0 +1,1 @@
+# Hand-Detection-in-python-3.11.9-with-cv2-and-mediapipe
